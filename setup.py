@@ -47,7 +47,7 @@ install_requires = [
     'google-cloud-storage>=2.9.0,<3.3.0',
     'matplotlib>=3.5.2,<4',
     'numpy>=1.21.5,<2.2.0',
-    'paramiko>=2.11.0,<5',
+    'paramiko>=2.11.0,<6',
     'python-snappy>=0.6.1,<1',
     'torch>=1.10,<3',
     'torchvision>=0.10',
@@ -84,7 +84,7 @@ extra_deps['dev'] = [
 
 extra_deps['docs'] = [
     'GitPython==3.2.1',
-    'docutils==0.17.1',
+    'docutils==0.23.1',
     'furo==2022.9.29',
     'myst-parser==0.16.1',
     'nbsphinx==0.9.1',
